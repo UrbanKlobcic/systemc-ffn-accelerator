@@ -1,0 +1,28 @@
+# CMake and local builds
+/build*/
+/cmake-build-*/
+/CMakeFiles/
+/CMakeCache.txt
+/CTestTestfile.cmake
+/Testing/
+/compile_commands.json
+/cmake_install.cmake
+/Makefile
+*.o
+*.a
+*.so
+*.vcd
+
+# Editor and platform files
+.vscode/
+.idea/
+.cache/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.env
+.env.*
+
+# Local presentation material
+/presentation/

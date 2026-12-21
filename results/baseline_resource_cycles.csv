@@ -1,0 +1,4 @@
+schedule,total_cycles,engine_only_cycles,engine_and_rx_cycles,rx_only_cycles,neither_engine_nor_rx_cycles,tx_busy_cycles,sram_busy_cycles,vector_busy_cycles,gate_up_rx_during_down_compute_cycles,down_rx_during_gate_up_compute_cycles,engines,tx_B_per_cycle,rx_B_per_cycle
+A,10296,3668,3400,2148,1080,258,1890,2774,0,0,1,32,32
+B,10348,4038,3030,2518,762,258,522,2774,0,0,1,32,32
+C,7642,1903,5165,383,191,258,142,2774,740,2495,1,32,32
